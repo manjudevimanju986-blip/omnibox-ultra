@@ -1,0 +1,18 @@
+{
+  "name": "OmniBox Ultra Pro",
+  "short_name": "OmniBox",
+  "description": "All-in-One Super App: QR, 58mm Thermal Bill, Photo B&W, SEO, GST & Arcade",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#38bdf8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
